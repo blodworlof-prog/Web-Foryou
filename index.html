@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Ti, Pequeñita ❤️</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<!-- MÚSICA DE FONDO -->
+    <audio id="musicaFondo" autoplay loop>
+        <source src="music/aquel_lugar.mp3.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+    </audio>
+
+    <!-- BOTÓN PARA ACTIVAR MÚSICA EN CELULARES -->
+    <button id="btnPlay" style="
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        padding: 12px 22px;
+        border: none;
+        background: #ff7ac3;
+        color: white;
+        border-radius: 14px;
+        font-size: 17px;
+        cursor: pointer;
+        box-shadow: 0 0 12px rgba(255, 122, 195, 0.7);
+        z-index: 9999;
+    ">▶ Reproducir música</button>
+
+    <script>
+        const audio = document.getElementById('musicaFondo');
+        const btn = document.getElementById('btnPlay');
+
+        btn.addEventListener('click', () => {
+            audio.play();
+            btn.style.display = 'none';
+        });
+
+        window.addEventListener('load', () => {
+            audio.volume = 0.8; 
+        });
+    </script>
+    <!-- FOTOS GRANDES DECORATIVAS DISPERSAS -->
+    <div id="floating-photos">
+        <img src="images/foto_1.jpg" class="float-photo">
+        <img src="images/foto_2.jpg" class="float-photo">
+        <img src="images/foto_3.jpg" class="float-photo">
+        <img src="images/foto_4.jpg" class="float-photo">
+        <img src="images/foto_5.jpg" class="float-photo">
+        <img src="images/foto_6.jpg" class="float-photo">
+    </div>
+
+    <!-- Corazones -->
+    <div class="hearts"></div>
+
+    <!-- SOBRE -->
+    <div id="envelope">
+        <div class="top-flap"></div>
+
+        <div class="pre-message" id="pre-message-text">
+            <p>Con mucho cariño.</p>
+            <p>De mí para ti ❤️</p>
+        </div>
+
+        <div class="letter-content" id="Carta_Love">
+            <h2>Pequeñita,</h2>
+
+            <p>
+                Mediante el aprendizaje que voy teniendo en mis cursos,
+                quise dedicarte una parte del conocimiento —claro con ayuda de IA jiji—
+                pero bueno, decirte que te quiero mucho.
+                Espero que mejores y pases esta horrible etapa que estés sintiendo.
+                Nunca dudes que te quiero y siempre estaré para ti.
+            </p>
+
+            <p>
+                Y si a veces no contesto, es porque estoy resentido un poco  
+                porque me dejas de hablar o porque ando ocupado uu.
+                Pero decirte que conocerte fue lo más bonito de los últimos años
+                que me pasó &lt;3
+            </p>
+
+            <br>
+
+            <p id="time-counter">El cariño por ti comenzó hace...</p>
+
+            <br>
+
+            <p>- Con mucho cariño, tu blanquito.</p>
+        </div>
+
+        <div class="base-envelope"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
